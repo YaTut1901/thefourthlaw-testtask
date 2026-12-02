@@ -45,3 +45,12 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Local media / generated frames
+videos/**/*.mp4
+videos/**/*.mov
+videos/**/*.mkv
+videos/**/*.webm
+videos/**/*.avi
+!videos/**/.gitkeep
+data/frames/
