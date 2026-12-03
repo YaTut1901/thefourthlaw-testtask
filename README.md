@@ -15,6 +15,16 @@ Eval (replacements for the original low-altitude eval clip):
 - https://www.pexels.com/video/14697861/
 - https://www.pexels.com/video/15978612/
 
+## Notebooks and intermediate results
+
+The notebooks either download the intermediate results automatically or let you run any step from scratch:
+
+- source videos: [Google Drive](https://drive.google.com/drive/u/0/folders/1og1Ui7Uu4fE9CByX5kXXzi0uXz-jMYdT)
+- labeled dataset (`train.zip`, `val.zip`) and distance-band CSVs: [Google Drive](https://drive.google.com/drive/folders/1n56jb1aFiVNk0MIeQASCMYme7txOQkEp)
+- trained models (`yolo11t_internal_640`, `yolo11t_internal_tile1280`, `yolo11t_full_tile1280`): [Google Drive](https://drive.google.com/drive/u/0/folders/1TGmOsyt8-fU5PJIQrrclM0cogYidWEPB)
+
+Each step writes its output to disk, and the next step reads it from there. A training cell skips training if its checkpoint already exists. This means you can either download everything and go straight to evaluation, or delete any intermediate result and regenerate it from that point.
+
 ## Dataset (`create_dataset.ipynb`)
 
 **Frames at 2 FPS.** The clips are smooth aerial footage with no rapid action, so neighbouring frames at 30 FPS are almost identical. 2 FPS gives enough variety without near-duplicates, and there is no need to vary the rate per clip. This yields 185 train frames and 140 val frames.
