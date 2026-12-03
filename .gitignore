@@ -54,3 +54,4 @@ videos/**/*.webm
 videos/**/*.avi
 !videos/**/.gitkeep
 data/frames/
+runs/
