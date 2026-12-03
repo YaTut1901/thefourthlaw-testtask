@@ -105,7 +105,3 @@ Or with JupyterLab:
 ```bash
 jupyter lab
 ```
-
-## Scripts
-
-- `scripts/hello.py` — starter script
